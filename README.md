@@ -33,12 +33,12 @@ To terminate the UI rendering, go the open terminal and click Ctrl + C, then cli
 ## Notes
 
 * I did try to use both Material UI and Tailwind but it was too overwhelming to incorporate for specific elements in the UI
-* I'll try to brush up on CSS over the week break
+* I'll try to brush up on CSS. I suck.
 * I noticed that the search filter does not find the new project added to the state
 * No errors on the console!
 
 ## Pending Improvements
 
-* Styling
+* Styling (of course!)
 * Once I become more familiar with state management, try to improve the UI to render the searched item even after it was just added
 * Include unit testing using Jest
