@@ -1,3 +1,14 @@
+@import "tailwindcss";
+
+.container {
+  max-width: 2000px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  size: 100%;
+}
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -19,20 +30,97 @@ a {
   text-decoration: inherit;
 }
 a:hover {
-  color: #535bf2;
+  color: #097a4f;
 }
 
 body {
-  margin: 0;
+  margin: 2.5%;
   display: flex;
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  align-items: center;
+  font-size: 1.1em;
+  font: Arial;
 }
 
 h1 {
-  font-size: 3.2em;
+  font-size: 2.2em;
   line-height: 1.1;
+  margin-bottom: 0.5em;
+  background-color: lightblue;
+  box-sizing: border-box;
+  align-items: baseline;
+  width: 15em;
+  align-content: center;
+}
+
+h2 {
+  font-size: 2em;
+  line-height: 1;
+  margin-bottom: 1.5em;
+  background-color: cornsilk;
+  box-sizing: border-box;
+}
+
+h3 {
+  font-size: 1.5em;
+  line-height: 1.1;
+  margin-bottom: 0.5em;
+  background-color: lightgray;
+  box-sizing: border-box;
+  align-items: center;
+}
+
+form {
+  font: inherit;
+  margin-bottom: 2em;
+  background-color: dimgray;
+  padding: 1em;
+  border-radius: 8px;
+  width: auto;
+}
+
+label {
+  font: inherit;
+  display: block;
+  margin-bottom: 0.5em;
+  font-weight: 500;
+  background-color: whitesmoke;
+}
+
+textarea {
+  font: inherit;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.4em 0.6em;
+  font-size: 1em;
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #ccc;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.search-input {
+  font: inherit;
+  font-size: 1em;
+  padding: 0.5em;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 1em;
+  background-color: dimgray;
+}
+
+input {
+  font: inherit;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.4em 0.6em;
+  font-size: 1em;
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #ccc;
 }
 
 button {
@@ -47,7 +135,7 @@ button {
   transition: border-color 0.25s;
 }
 button:hover {
-  border-color: #646cff;
+  border-color: #0d885f;
 }
 button:focus,
 button:focus-visible {
